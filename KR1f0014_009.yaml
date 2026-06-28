@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 觀風章第九惟臣以天子之命出於四方以觀風聽不可以不聰視不可以不明鄭玄注使臣之行如君耳目不聰不明不勝其任聰則審於事明則辨於理鄭玄注不聰則惑其所聞不明則蔽其所見理辨則忠事審則分鄭玄注理不辨則其斷偏事不審則其信惑君子去其私正其色鄭玄注私去則情滅色正則邪遠不害理以傷物鄭玄注求罪為公則成刻浮不憚勢以舉任鄭玄注舉必以才不必以勢惟善是與惟惡是除鄭玄注善雖讎必薦惡雖親必去以之而陟則有成鄭玄注君子效能也以之而出則無怨鄭玄注小人伏罪也夫如是則天下敬職萬邦以寧鄭玄注官務修政人始獲安詩云載馳載驅周爰咨諏鄭玄注勤勞不寧善斯勸矣
+  hash: sha256:94b6bb631ad8b0af5ca7525bb51879244e0514fdda37178f6249aaf69621699b
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_009-1a.3-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:9ad0e2afbfcf3a3fb8be1f1bbcc808222654e23b7a080989dfa7ad267b02d577

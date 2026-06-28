@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 武備章第八王者立武以威四方安萬人也鄭玄註武德主寧靜非形於征伐也淳德布洽戎夷稟命統軍之帥鄭玄註命不可辱帥不可失國之大寄非易其人仁以懷之鄭玄註撫其疾苦使之咸懷義以厲之鄭玄註示其慷慨使其激勸禮以訓之鄭玄註明其節制使之有序信以行之鄭玄註審其遠近使之必行賞以勸之鄭玄註懸其爵賞使之慕功刑以嚴之鄭玄註威其鈇鉞使之懼罪行此六者謂之有利鄭玄註六者並用闕則失之故晉將用師子犯曰未知信之類是也故得師盡其心竭其力致其命鄭玄註士卒從教故師得利是以攻之則克守之則固武備之道也鄭玄註武可以備而不用不可以用而不備也詩云赳赳武夫公侯干城鄭玄註有其武才堪其扞禦
+  hash: sha256:060f09bac1ad24187feb1c6610c7f6a04099c2a9225042140597fdc43c48e521
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_008-1a.3-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:2b272fd7ed37b15991935cac36ed16f69c7f53f42f8574d496a971f5de78e2f6

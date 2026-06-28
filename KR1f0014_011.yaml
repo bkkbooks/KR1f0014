@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 廣為國章第十一廣為國章第十一明主之為國也任於正去於邪鄭玄注任正則君子道長去邪則小人道消邪則不忠忠則必正鄭玄注忠則不邪正則必忠有正然後用其能鄭玄注能而無正則邪正而有能則忠是故師保道德股肱賢良鄭玄注周為保召為師元為股凱為肱內睦以文外威以武鄭玄注教莫若文威莫若武被服禮樂隄防政刑鄭玄注禮樂德之則不可違躬政刑禮之要不可破壞故得大化興行蠻夷率服鄭玄注化行文備夷服武偃人臣和悅邦國平康鄭玄注禮樂善而政刑清也此君能任臣下忠上信之所致也鄭玄注臣在忠於君君在委於臣詩云濟濟多士文王以寧鄭玄注成廈非一木之才為國資庶臣之力
+  hash: sha256:49a2b1669def8fbc68da257a533ff5342773e1c05374f55f80128837b2f4afe9
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_011-1a.1-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:59d78e1891b7fcf1ddad55ca020ff624d7988339674271239ce196e6084bd8cf

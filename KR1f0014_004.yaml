@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 百工章第四有國之建百工惟才守位謹常非忠之道鄭玄注此乃守常之臣也故君子之事上也入則獻其謀鄭玄注公家之利知無不言出則行其政鄭玄注既在其位職思其憂居則思其道鄭玄注益國之道動則有儀鄭玄注百事之儀秉職不回言事無憚苟利社稷則不顧其身鄭玄注愛己曲從則為尸素上下用成故昭君德蓋百工之忠也鄭玄注君任工能工奉君政政成於下德歸於上詩云靖共爾位好是正直鄭玄注恭可以成正直可以獻忠
+  hash: sha256:d2a61f1ab54d88b38f160559f9e1b14b31cbc27e29a8d52f0d56372c0b3244d9
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_004-1a.3-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:39291eec9d8c2ee892f7d2b33acaaaa683fde9acddb63a1fc1d1280196c6d79b

@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 保孝行章第十夫惟孝者必貴於忠鄭玄注若思孝而忘忠猶求福而棄天忠苟不行所率猶非其道鄭玄注忠不居心動皆邪僻是以忠不及之而失其守鄭玄注自貽伊罰求安可乎匪惟危身辱及親也鄭玄注既失於忠又失於孝故君子行其孝必先以忠竭其忠則福祿至矣鄭玄注忠則得福祿則榮親故得盡愛敬之心以養其親施及於人鄭玄注守忠之道衆善攸歸身安親樂得盡其養此之謂保孝行也鄭玄注以忠之故得保於孝詩云孝子不匱永錫爾類鄭玄注考叔行孝施於莊公君子善之此之謂也
+  hash: sha256:7723443d5cb534b51d0dc9d1c4a101f5f1b9ab8a2a166be4b2525f7f49834b71
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_010-1a.3-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:fbabf7342f82f211a2ead4eaa9da2c46e8e22c0b562e78c560d94d66fd35df1f

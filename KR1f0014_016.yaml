@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 證應章第十六惟天監人善惡必應鄭玄注為善則吉為惡則凶善莫大於作忠鄭玄注百行大善無忠皆忘惡莫大於不忠鄭玄注大惡之惡為逆者殃忠則福祿至焉不忠則刑罰加焉鄭玄注忠則言播聞未有不祿不忠則不忠彰兆未有不刑君子守道所以長守其休小人不常所以自陷其咎鄭玄注天意本休君子知而順之天意無咎小人求而取之休咎之徵也不亦明哉鄭玄注天監孔明勿謂茫昧書云作善降之百祥作不善降之百殃鄭玄注禍福無門惟人自召
+  hash: sha256:9296641f16ddf1bd4be5433752df1c972e1a15414b3a6aee2829257ca07a7cbb
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_016-1a.3-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:c0b913bd702a1f45471e527da63333cc9d91d6dfd53e650f13cb4115aafc2d58

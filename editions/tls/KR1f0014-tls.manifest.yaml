@@ -1,0 +1,402 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1
+canonical_location: https://kanripo.org/bkk/KR1f0014/tls/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 忠經
+  identifiers:
+    krp: KR1f0014
+  tags:
+    kr-categories: KR1f
+    tls-internal:
+    - core
+    - swl
+    - tr-en
+    tls-dates: dat06110
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+  edition:
+    short: tls
+assets:
+  parts:
+  - {seq: 1, filename: KR1f0014_001-tls.yaml, hash: 'sha256:1080bd585cdf743ca4623528b3be2d9c81f3ee6fa377ac17128dc88cb89a2d77'}
+  - {seq: 2, filename: KR1f0014_002-tls.yaml, hash: 'sha256:f5a8a30aec1d94dd93fee052d78482c48e1c9eee54c4252d8a7c0d0da2c934cb'}
+  - {seq: 3, filename: KR1f0014_003-tls.yaml, hash: 'sha256:de7c7d3ac3a6ccf65e2f15004aabcbee095756153e4838b3b9ad009bffffec82'}
+  - {seq: 4, filename: KR1f0014_004-tls.yaml, hash: 'sha256:9b0e455f506f1342e28f1831bdcd6ca5306f3337f9c69c7a06b7b3dc513e7886'}
+  - {seq: 5, filename: KR1f0014_005-tls.yaml, hash: 'sha256:d8aae93eef8b1448f8782f67ffbd9dc89a9f4ec648a020fbcc76e58e04d6c6a8'}
+  - {seq: 6, filename: KR1f0014_006-tls.yaml, hash: 'sha256:cdbf5a3cf640ebaecd9adb33ab462381dbd5248cb9ccd8f724b6258bbfa177f7'}
+  - {seq: 7, filename: KR1f0014_007-tls.yaml, hash: 'sha256:75667e27bfee4fc7dffe97b509581d32d108db6fdd00d2aabda373d032c99eee'}
+  - {seq: 8, filename: KR1f0014_008-tls.yaml, hash: 'sha256:2b272fd7ed37b15991935cac36ed16f69c7f53f42f8574d496a971f5de78e2f6'}
+  - {seq: 9, filename: KR1f0014_009-tls.yaml, hash: 'sha256:78a029f680bee77b69f7035e87a80b7a70e4c099d6258339976282299a5258b2'}
+  - {seq: 10, filename: KR1f0014_010-tls.yaml, hash: 'sha256:8a8e30a5167333ddeced24941e7f3ad85098db8cc03850293f4e29f0b8619b6c'}
+  - {seq: 11, filename: KR1f0014_011-tls.yaml, hash: 'sha256:3c2bea124f70e556a14250836988cee70d878f7105f3f980c3fb2cc1628aacb9'}
+  - {seq: 12, filename: KR1f0014_012-tls.yaml, hash: 'sha256:9948ee515689ba6b36ca8f4f84293997ca48ff451722c00bafc8814eb23563bd'}
+  - {seq: 13, filename: KR1f0014_013-tls.yaml, hash: 'sha256:5a57785069ffcb01fdd0fe7f27d7e9eb06f3be704ba613dca8319bbdd4221485'}
+  - {seq: 14, filename: KR1f0014_014-tls.yaml, hash: 'sha256:6a1e977186663a0992169b6e16df9d215377fe2b1e163cf84c494ff27a8d6a02'}
+  - {seq: 15, filename: KR1f0014_015-tls.yaml, hash: 'sha256:5d1c94d2ea86702b24ab546a4cb507922de507fee08efc3f6e77b17559b6f741'}
+  - {seq: 16, filename: KR1f0014_016-tls.yaml, hash: 'sha256:cafed90d0c4e8ef5585bddf76094de3581808a1eaf448cdd97db2a558a4e14f5'}
+  - {seq: 17, filename: KR1f0014_017-tls.yaml, hash: 'sha256:65bae292dcd6901eb77ca658754505d3d40e00f7cfabb3e757b1f83390c88d90'}
+  - {seq: 18, filename: KR1f0014_018-tls.yaml, hash: 'sha256:701ab8fbeffc8c149a26f7b406d3760b505d053ed15fcf11078ea67d49b45149'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1f0014_001-tls.markers.yaml, hash: 'sha256:b23a9eb441479cd6428c22b5cd396b4c969ca4825cb5e2f2a804635db9674cbc'}
+  - {seq: 2, role: markers, filename: assets/KR1f0014_002-tls.markers.yaml, hash: 'sha256:40927432636171a7cdcfa7a8baf1e3b6cbafd3100c51106ecbe8bd8982822025'}
+  - {seq: 3, role: markers, filename: assets/KR1f0014_003-tls.markers.yaml, hash: 'sha256:fd76e812f8be38c23e80a32ff81b19386143784319d583de4e8840192ad586ed'}
+  - {seq: 4, role: markers, filename: assets/KR1f0014_004-tls.markers.yaml, hash: 'sha256:6d1f6538ab8091b11b48a877a492cd92bfafd3ba8b182b11ac31c7690895b44f'}
+  - {seq: 5, role: markers, filename: assets/KR1f0014_005-tls.markers.yaml, hash: 'sha256:e74c888e387be10160af7b91f24c28174a5999fc9070fb3c27e41d816c107d49'}
+  - {seq: 6, role: markers, filename: assets/KR1f0014_006-tls.markers.yaml, hash: 'sha256:19c018684d86c97aa48445437975e18a94b85d1d312eb17ec2d9adb1f9ad4de6'}
+  - {seq: 7, role: markers, filename: assets/KR1f0014_007-tls.markers.yaml, hash: 'sha256:68faceba268694e032a35bdac9fdd4cc1aaa9b0135d8a03a00c99fb19105f6e5'}
+  - {seq: 8, role: markers, filename: assets/KR1f0014_008-tls.markers.yaml, hash: 'sha256:c39c147407ca3e0e4a68facf0bcb579e1ac3fba530e8a617f16f183a48b099e5'}
+  - {seq: 9, role: markers, filename: assets/KR1f0014_009-tls.markers.yaml, hash: 'sha256:c69e15382e36d85fd14f8754d27ed3376765d580cbf26bbbfd379558416d2d5c'}
+  - {seq: 10, role: markers, filename: assets/KR1f0014_010-tls.markers.yaml, hash: 'sha256:058369b522d26060925844373eb98ef6c5342e4a96e7eca2bc9e5f5c4b10274d'}
+  - {seq: 11, role: markers, filename: assets/KR1f0014_011-tls.markers.yaml, hash: 'sha256:a54ae469e372fadb39476d9e9e2cff803a301deed5e050fad63b0f584e179a96'}
+  - {seq: 12, role: markers, filename: assets/KR1f0014_012-tls.markers.yaml, hash: 'sha256:834cba65a0a4085af584c9f962b73fe752cbd5856d0abee4e0b7f819b4bcdea3'}
+  - {seq: 13, role: markers, filename: assets/KR1f0014_013-tls.markers.yaml, hash: 'sha256:2217acf90ade7844a29a4fb5676b16169fd3af0aefeb4e5639dfccc7f90e42d0'}
+  - {seq: 14, role: markers, filename: assets/KR1f0014_014-tls.markers.yaml, hash: 'sha256:ca73550e81051670903310f01d9b5c92b58cbc6a914290d1190ad2be7c5ed051'}
+  - {seq: 15, role: markers, filename: assets/KR1f0014_015-tls.markers.yaml, hash: 'sha256:9528d3805bcdd1fd28fe19017c5220e934ed9b69a4f39feb5eda7b4aa9e6700f'}
+  - {seq: 16, role: markers, filename: assets/KR1f0014_016-tls.markers.yaml, hash: 'sha256:09d26b1d6bc80d0c77be6c898a22219485ad602145ce78bc6a0405239ef75857'}
+  - {seq: 17, role: markers, filename: assets/KR1f0014_017-tls.markers.yaml, hash: 'sha256:94816ea2e833a76d542e14a48247225a45a52491b71ed21d6c57f1bb6690a0f8'}
+  - {seq: 18, role: markers, filename: assets/KR1f0014_018-tls.markers.yaml, hash: 'sha256:035d71c85c5b79afdca5e3a387da398cdf513e2c3b062d877d182ec84105ea2b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1f0014_tls_001-1a.3-h
+    span:
+    - body
+    - 0
+    - 408
+  label: 天地神明章第一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1f0014_tls_001-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 天地神明章第一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1f0014_tls_002-1a.3-h
+    span:
+    - body
+    - 0
+    - 263
+  label: 聖君章第二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1f0014_tls_002-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 聖君章第二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1f0014_tls_003-1a.3-h
+    span:
+    - body
+    - 0
+    - 258
+  label: 冢臣章第三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR1f0014_tls_003-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 冢臣章第三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR1f0014_tls_004-1a.3-h
+    span:
+    - body
+    - 0
+    - 177
+  label: 百工章第四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR1f0014_tls_004-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 百工章第四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR1f0014_tls_005-1a.3-h
+    span:
+    - body
+    - 0
+    - 352
+  label: 守宰章第五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR1f0014_tls_005-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 守宰章第五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR1f0014_tls_006-1a.3-h
+    span:
+    - body
+    - 0
+    - 147
+  label: 兆人章第六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR1f0014_tls_006-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 兆人章第六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR1f0014_tls_007-1a.3-h
+    span:
+    - body
+    - 0
+    - 300
+  label: 政理章第七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR1f0014_tls_007-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 政理章第七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR1f0014_tls_008-1a.3-h
+    span:
+    - body
+    - 0
+    - 263
+  label: 武備章第八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR1f0014_tls_008-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 武備章第八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR1f0014_tls_009-1a.3-h
+    span:
+    - body
+    - 0
+    - 252
+  label: 觀風章第九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR1f0014_tls_009-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 觀風章第九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR1f0014_tls_010-1a.3-h
+    span:
+    - body
+    - 0
+    - 200
+  label: 保孝行章第十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR1f0014_tls_011-1a.1-h
+    span:
+    - body
+    - 0
+    - 250
+  label: 廣為國章第十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR1f0014_tls_011-1a.1-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 廣為國章第十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR1f0014_tls_012-1a.3-h
+    span:
+    - body
+    - 0
+    - 297
+  label: 廣至理章第十二
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR1f0014_tls_012-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 廣至理章第十二
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR1f0014_tls_013-1a.3-h
+    span:
+    - body
+    - 0
+    - 167
+  label: 揚聖章第十三
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR1f0014_tls_013-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 揚聖章第十三
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR1f0014_tls_014-1a.3-h
+    span:
+    - body
+    - 0
+    - 299
+  label: 辨忠章第十四
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR1f0014_tls_014-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 辨忠章第十四
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR1f0014_tls_015-1a.3-h
+    span:
+    - body
+    - 0
+    - 238
+  label: 忠諫章第十五
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR1f0014_tls_015-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 忠諫章第十五
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR1f0014_tls_016-1a.3-h
+    span:
+    - body
+    - 0
+    - 184
+  label: 證應章第十六
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR1f0014_tls_016-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 證應章第十六
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR1f0014_tls_017-1a.3-h
+    span:
+    - body
+    - 0
+    - 310
+  label: 報國章第十七
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR1f0014_tls_017-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 報國章第十七
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR1f0014_tls_018-1a.3-h
+    span:
+    - body
+    - 0
+    - 306
+  label: 盡忠章第十八
+  type: section
+  level: 1
+hash: sha256:596d841504cb96ea5b4207a7e22d8d8164d46d82cc9d6ccac53241e02d8d6a73

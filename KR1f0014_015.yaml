@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 忠諫章第十五忠臣之事君也莫先於諫鄭玄注糾過正德惟能諫之下能言之上能聽之則王道光矣鄭玄注上能聽下不能言則虛其聽下能言而上不能聽則虛其言言聽俱能則君臣諫合則其道光明也諫於未形者上也鄭玄注先事而止君違不聞諫於已彰者次也鄭玄注出未及施改之非後諫於既行者下也鄭玄注行而能改雖下猶愈違而不諫則非忠臣鄭玄注從君所昏是乃罪也夫諫始於順辭中於抗議終於死節以成君休以寧社稷鄭玄注順辭不從犯顏抗議抗議不從則繼之以死其能使君改過為美社稷之安固也書云木從繩則正后從諫則聖鄭玄注繩直可以正木臣忠可以正主也
+  hash: sha256:ce668d25178656952e321c190859b317db39f4cfac72292af61123875467209d
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_015-1a.3-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:63eccd51071b8e1fd69b48904f61b1945223c14be1361cc5611614112f19fd9f

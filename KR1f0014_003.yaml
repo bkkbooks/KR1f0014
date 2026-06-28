@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1f0014/tls/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 冢臣章第三為臣事君忠之本也本立而後化成鄭玄注雖有周孔之才必以忠為本也冢臣於君可謂一體下行而上信故能成其忠鄭玄注股肱動於下元首隨於上以其義同其心不異夫忠者豈惟奉君忘身狥國忘家正色直辭臨難死節已矣鄭玄注此皆忠之常道固所常行未盡冢宰之事在乎沉謀潛運正國安人鄭玄注至忠無迹誠在沉潛任賢以為理端委而自化鄭玄注官各得人何事之有尊其君有天地之大日月之明陰陽之和四時之信鄭玄注蓋之如天容之如地昭之如日月調之如陰陽不言而信如四時若是君體用盡矣聖德洋溢頌聲作焉鄭玄注樂之於中和之於外書云元首明哉股肱良哉庶事康哉鄭玄注君明則臣良臣良則事康
+  hash: sha256:fed4adbf1fa004ddf68198c79dc683492aed57530215976f40e1dba8bc1de458
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1f0014_tls_003-1a.3-h}
+metadata:
+  title: 忠經
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR1f0014.xml
+hash: sha256:82d67619ac5244f0d4cb6fe1d65ea10252e6d83da3b392690df563430b038c1b
